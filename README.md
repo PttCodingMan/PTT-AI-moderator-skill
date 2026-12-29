@@ -1,3 +1,11 @@
+# 已搬家
+
+這個 repo 是舊版，不再更新。請改用 [PttCodingMan/ptt-ai-moderator](https://github.com/PttCodingMan/ptt-ai-moderator)。
+
+This is an older version and is no longer updated. Use [PttCodingMan/ptt-ai-moderator](https://github.com/PttCodingMan/ptt-ai-moderator) instead.
+
+---
+
 # PTT AI 版主助理（PTT AI Moderator Assistant）
 
 透過 [PyPtt / PTT MCP server](https://github.com/PttCodingMan/PyPtt) 讓 [Claude Code](https://claude.com/claude-code) 巡邏 PTT 看板最近的文章（含推噓文留言），比對「該板板規 + 通用 PTT 站規」，列出可能違規的文章、理由與建議處置，供板主裁量。
